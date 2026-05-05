@@ -193,6 +193,6 @@ if __name__ == '__main__':
     torch.manual_seed(args.seed)
     torch.cuda.manual_seed(args.seed)
     torch.cuda.manual_seed_all(args.seed)
-    for i in range(10):
-        main(args)
+    
+    main(args)
 
